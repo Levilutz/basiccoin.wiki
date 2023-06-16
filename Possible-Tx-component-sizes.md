@@ -32,4 +32,4 @@ sig
 72 249906
 ```
 
-It seems clear that the public key will consistently be 91 bytes, while the signature seems to be <= 72 bytes without a clear lower bound.
+It seems clear that the public key will consistently be 91 bytes, while the signature seems to be <= 72 bytes without a clear lower bound. The signature's mean size is 70.996377 bytes.
